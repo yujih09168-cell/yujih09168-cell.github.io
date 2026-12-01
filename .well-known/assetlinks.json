@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.yujih09168.studia",
+      "sha256_cert_fingerprints": [
+        "76:1E:17:F6:5A:A0:21:11:85:DF:CE:0C:F7:54:A5:A7:58:EF:9D:D0:70:0F:2B:93:4F:92:14:CE:4E:A6:D7:34"
+      ]
+    }
+  }
+]
